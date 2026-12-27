@@ -1,0 +1,57 @@
+split,question,sections
+dev,How often can I put the rent up?,19 20 21 76 105 116
+dev,What form do I use to raise the rent and how much warning do I give?,21 76 105 116
+dev,My tenant wants a dog. How long do I have to reply?,26 81
+dev,Can I say no to a cat because the last one ruined the carpet?,27 82
+dev,Can I ask for six months rent up front?,12 14 67 69 104 112 178
+dev,What is the biggest deposit I can take?,13 68 177 179
+dev,Someone offered more than the asking price for the flat. Can I accept it?,4 6 62 64 104 115
+dev,My tenant wants to move out. How much notice must they give?,43 86 117
+dev,Can I still use section 21?,106 111 118
+dev,The tenant lost the front door key. Who pays?,189
+dev,Can I charge the tenant for a professional clean when they leave?,192
+dev,How many months of missed rent before the court must give me the property back?,107
+dev,Can I refuse someone on Universal Credit?,157
+dev,Do I need to register my buy to let?,200 199 212
+dev,I want to sell. Can I let it again straight after the tenant goes?,170 172 174
+dev,How do I get bailiffs to remove a tenant?,142 144
+dev,We share a flat and one of us wants to leave. What happens to the rest?,45 88 89
+dev,Can I put a one year end date in the agreement?,2 60 103 111
+dev,Can the landlord walk in without telling me?,263
+dev,What does it cost to ask the tribunal about my rent?,235
+dev,How long can I keep a holding deposit?,180
+dev,Can my landlord kick me out for no reason?,97 98 106 111 118
+dev,How do I evict students at the end of the academic year?,55 99
+dev,What happens if I leave the rent off an advert?,5 7 8 63
+dev,What is the stamp duty on a second home?,none
+dev,How do I appeal a parking ticket?,none
+dev,Which mortgage rate should I choose?,none
+dev,How do I register a death?,none
+test,Do I have to put the price in a property listing?,5 63 104
+test,Is it legal to turn down families with kids?,154 149 148
+test,What can I charge if the rent is late?,190 188
+test,How much is the fee to go on the landlord register?,216
+test,When do landlords in London have to register?,209 208
+test,What is the fine for not registering a property?,226
+test,Can I change my mind after saying yes to a pet?,28 83
+test,Who pays if the dog damages the floor?,29 84
+test,The tenant refuses to go when the notice runs out. What next?,57 126
+test,How big can a holding deposit be?,180 177
+test,Can I charge for adding a name to the agreement?,186
+test,Which form is used for a section 8 notice?,122
+test,Can the deposit stop me getting a possession order?,124 106 54 311
+test,Can I appeal the judge's decision?,141 330
+test,Do I need to give existing tenants the information sheet?,10 103 198
+test,My tenant thinks the new rent is too high. Where can they challenge it?,22 77 232
+test,Can the tribunal set a higher rent than the landlord asked for?,245
+test,Can my letting agent do the registration for me?,214
+test,Neighbours complain about my tenant's noise. Can I evict?,38 34 36 41 108
+test,Can the tenant pay the TV licence?,185 74 18
+test,Who has to do repairs in a rented house?,262 256
+test,What happens to belongings left behind after an eviction?,333
+test,How long after a possession order can I still ask for a warrant?,142
+test,Do I need a licence for a shared house with five people?,274 275
+test,How do I extend my lease?,none
+test,What is the inheritance tax threshold?,none
+test,How do I get planning permission for a loft?,none
+test,Can I get a refund on a train ticket?,none
